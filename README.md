@@ -1,2 +1,2 @@
-# vinnovate-project
-vinnovateit project on rohit sharma
+# RS-project
+Basic Frontend project on rohit sharma
